@@ -11,4 +11,4 @@ Most of my work is in private repos (company code under NDA). Public here: small
 
 **Stack:** Python, TypeScript, SQL · Claude, OpenAI, Gemini, MCP, RAG · n8n · Odoo 18 · FastAPI, Celery, PostgreSQL · Docker, Linux
 
-[LinkedIn](https://www.linkedin.com/in/luka-hrachov-8b3b98399) · Telegram [@LukaUkr](https://t.me/LukaUkr) · lukagrachov6@gmail.com
+[LinkedIn](https://www.linkedin.com/in/luka-hrachov) · Telegram [@LukaUkr](https://t.me/LukaUkr) · lukagrachov6@gmail.com
